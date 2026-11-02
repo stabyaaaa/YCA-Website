@@ -400,6 +400,7 @@
         </div>
     </div>
 </section>
+
 <!-- ================= WHO WE ARE ================= -->
 <section id="who-we-are" class="relative py-20 lg:py-28 bg-slate-100/60">
         @if(canEditCms())

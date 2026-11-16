@@ -205,7 +205,7 @@
                 type="button"
                 id="enableAboutHeroEdit"
                 class="px-5 py-2.5 rounded-xl bg-pink-brand border border-white/20 text-white font-semibold shadow-lg hover:bg-white/20 transition">
-                Edit Hero
+                Edit Heroooo
             </button>
 
             <button

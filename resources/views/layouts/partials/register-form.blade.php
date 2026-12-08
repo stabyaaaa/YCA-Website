@@ -166,7 +166,19 @@
         @error('terms_accepted')
             <p class="text-sm text-red-600 mt-1">{{ $message }}</p>
         @enderror
+        {{-- Cloudflare Turnstile --}}
+        <div class="mt-6 flex flex-col items-center">
+            <div class="cf-turnstile"
+                data-sitekey="{{ config('services.turnstile.site_key') }}"
+                data-theme="light">
+            </div>
 
+            @error('cf-turnstile-response')
+                <p class="text-sm text-red-600 mt-2">
+                    {{ $message }}
+                </p>
+            @enderror
+        </div>
         {{-- Register Button --}}
         <button type="submit"
                 :disabled="loading"
@@ -179,6 +191,7 @@
 
             <span x-text="loading ? 'Creating Account...' : 'Create Account'"></span>
         </button>
+        
 
     </form>
 

@@ -402,8 +402,8 @@
                                                leading-6
                                                text-slate-400"
                                     >
-                                    Yunus Center    
-                                    AIT<br>
+                                    Yunus Center, 
+                                    Asian Institute of Technology<br>
                                         Klong Luang, Pathum Thani<br>
                                         Thailand
                                     </p>    

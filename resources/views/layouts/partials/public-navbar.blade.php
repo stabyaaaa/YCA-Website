@@ -15,17 +15,24 @@
         <div class="flex justify-between items-center h-full">
 
             <!-- ================= LOGO ================= -->
-            <a 
-                href="{{ url('/') }}" 
-                class="flex items-center gap-3 group transition-all duration-500"
-                :class="{ 'scale-95': scrolled }"
-            >
-                <img 
-                    src="{{ asset('images/wepowerlogo.png') }}" 
-                    alt="Logo"
-                    class="h-14 w-auto object-contain"
-                >
-            </a>
+            <!-- ================= LOGOS ================= -->
+<a
+    href="{{ url('/') }}"
+    class="flex items-center gap-4 group transition-all duration-500"
+    :class="{ 'scale-95': scrolled }"
+>
+    <img
+        src="{{ asset('images/ESMAP-Logo.png') }}"
+        alt="ESMAP Logo"
+        class="h-12 w-auto object-contain"
+    >
+
+    <img
+        src="{{ asset('images/wepowerlogo.png') }}"
+        alt="WePOWER Logo"
+        class="h-14 w-auto object-contain"
+    >
+</a>
 
 
             <!-- ================= DESKTOP NAV ================= -->
@@ -117,16 +124,7 @@
                 </div>
 
 
-                <!-- YUNUS CENTER AIT -->
-                <a 
-                    href="https://www.yunuscenterait.org/" 
-                    class="nav-link" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                >
-                    Yunus Center AIT
-                </a>
-
+                
 
                 <!-- ANNOUNCEMENTS -->
                 <a 
@@ -358,15 +356,7 @@
                 </div>
 
 
-                <!-- YUNUS CENTER AIT -->
-                <a 
-                    href="https://www.yunuscenterait.org/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="mobile-link"
-                >
-                    Yunus Center AIT
-                </a>
+              
 
 
                 <!-- ANNOUNCEMENTS -->

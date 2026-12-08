@@ -111,20 +111,35 @@
             Do you want to create a new WePOWER account using this Google account?
         </p>
 
-        <div class="flex gap-3 justify-center">
-            <form method="POST" action="{{ route('google.register') }}">
-                @csrf
-                <button type="submit"
-                        class="px-5 py-2 rounded-lg bg-blue-600 text-white font-semibold">
-                    Yes, Register
-                </button>
-            </form>
+         <form method="POST" action="{{ route('google.register') }}">
+    @csrf
 
-            <a href="{{ route('home') }}"
-               class="px-5 py-2 rounded-lg bg-gray-100 text-gray-700 font-semibold">
-                Cancel
-            </a>
+    {{-- Cloudflare Turnstile --}}
+    <div class="mb-6 flex flex-col items-center">
+        <div class="cf-turnstile"
+             data-sitekey="{{ config('services.turnstile.site_key') }}"
+             data-theme="light">
         </div>
+
+        @error('cf-turnstile-response', 'googleRegister')
+            <p class="text-sm text-red-600 mt-2">
+                {{ $message }}
+            </p>
+        @enderror
+    </div>
+
+    {{-- Registration Actions --}}
+    <div class="flex gap-3 justify-center">
+        <button type="submit"
+                class="px-5 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-semibold">
+            Yes, Register
+        </button>
+
+        <a href="{{ route('home') }}"
+           class="px-5 py-2 rounded-lg bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold">
+            Cancel
+        </a>
+    </div>
     </div>
 </div>
 @endif

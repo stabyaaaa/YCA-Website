@@ -79,13 +79,13 @@
                     <!-- ABOUT DROPDOWN MENU -->
                     <div 
                         x-show="open"
-                        x-transition
+                        x-transition.opacity.duration.200ms
                         style="display:none;"
                         class="absolute left-1/2 -translate-x-1/2 top-full mt-5
-                               w-56 bg-white/95 backdrop-blur-xl
-                               border border-gray-200
-                               rounded-2xl shadow-2xl
-                               overflow-hidden z-50"
+                            w-56 bg-white/95 backdrop-blur-xl
+                            border border-gray-200
+                            rounded-2xl shadow-2xl
+                            overflow-hidden z-50"
                     >
 
                         <a 

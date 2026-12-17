@@ -572,9 +572,9 @@
         ],
 
         56 => [
-            'name' => '',
+            'name' => 'RP Sanjiv Goenka Group',
             'category' => 'Private Utility',
-            'country' => '',
+            'country' => 'India',
             'website' => '#'
         ],
 
